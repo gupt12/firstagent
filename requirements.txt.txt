@@ -1,5 +1,0 @@
-crewai==0.28.8
-langchain-community==0.0.38
-tavily-python==0.3.3
-yfinance==0.2.40
-pandas==2.2.2
